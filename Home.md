@@ -23,6 +23,6 @@
 
 ## 번역이 끝나면
 
-[풀 리퀘스트](https://github.com/iamroot-ai-2th/iamroot-ai-2th.github.io/pulls) 에 해당 브랜치를 등록해주세요.
+[풀 요청](https://github.com/iamroot-ai-2th/iamroot-ai-2th.github.io/pulls)에 해당 브랜치를 등록해주세요.
 
 다른 구성원이 변경사항을 리뷰한 뒤, `master` 브랜치에 병합할 수 있습니다.
